@@ -1,6 +1,6 @@
-import axios from 'axios';
+import axios from '../utils/axiosConfig';
 
-const API_URL = '/api/invoices';
+const API_URL = '/invoices';
 
 const getInvoices = async (token) => {
     const config = {

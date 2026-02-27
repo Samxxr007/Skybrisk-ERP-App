@@ -1,6 +1,6 @@
-import axios from 'axios';
+import axios from '../utils/axiosConfig';
 
-const API_URL = '/api/products';
+const API_URL = '/products';
 
 // Get all products
 const getProducts = async (token) => {

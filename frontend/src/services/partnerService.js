@@ -1,6 +1,6 @@
-import axios from 'axios';
+import axios from '../utils/axiosConfig';
 
-const API_URL = '/api/partners';
+const API_URL = '/partners';
 
 // Get all partners (can filter by type)
 const getPartners = async (type, token) => {

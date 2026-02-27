@@ -1,6 +1,6 @@
-import axios from 'axios';
+import axios from '../utils/axiosConfig';
 
-const API_URL = '/api/orders';
+const API_URL = '/orders';
 
 // Get all orders (can filter by type/status)
 const getOrders = async (params, token) => {
